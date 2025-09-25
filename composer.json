@@ -1,5 +1,5 @@
 {
-    "name": "xemlock/htmlpurifier-html5",
+    "name": "totara/htmlpurifier-html5",
     "type": "library",
     "description": "HTML5 support for HTML Purifier",
     "keywords": [
@@ -14,12 +14,6 @@
     ],
     "homepage": "https://github.com/xemlock/htmlpurifier-html5",
     "license": "MIT",
-    "authors": [
-        {
-            "name": "xemlock",
-            "email": "xemlock@gmail.com"
-        }
-    ],
     "require": {
         "php": ">=5.3",
         "ezyang/htmlpurifier": "^4.8"
@@ -46,5 +40,8 @@
     },
     "suggest": {
         "masterminds/html5": "Required to use HTMLPurifier_Lexer_HTML5"
+    },
+    "replace": {
+        "xemlock/htmlpurifier-html5": "self.version"
     }
 }
